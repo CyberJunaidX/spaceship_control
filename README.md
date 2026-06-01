@@ -1,4 +1,4 @@
-# spaceship_control
+# Arduino_Spaceship_Control_Interface
 An Arduino project that controls LEDs based on a button input — simulating a spaceship control panel.
 
 📋 Description
